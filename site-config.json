@@ -1,0 +1,26 @@
+{
+  "site_id": "c3c72ab6fb98",
+  "repo": "sivutnopeasti/martan-salonki-c3c72ab6fb98",
+  "company": "Martan Salonki",
+  "email": "gabriel.mansnerus@gmail.com",
+  "issue_number": 27,
+  "images": {
+    "hero": {
+      "url": "https://i.ibb.co/NgMJyJML/af5fd142-0bda-4c99-b025-16a22d6527d7-rw-1920.jpg",
+      "alt": "Kampaaja tekee hiuspohjantarkistusta asiakkaalle Martan Salongissa"
+    },
+    "image-1": {
+      "url": "https://i.ibb.co/QjcqXFCh/Gemini-Generated-Image-x80a40x80a40x80a-1.jpg",
+      "alt": "Martan Salongissa viihtyvä tila"
+    }
+  },
+  "texts": {
+    "h1": "Hiushoito, joka alkaa hiuspohjan tuntemisesta",
+    "h2_1": "Hiuspalvelut Martan Salongissa",
+    "h2_2": "Pieni kampaamo Teirinkadulla",
+    "h2_3": "Varaa aika puhelimitse tai lomakkeella",
+    "h2_4": "Yhteystiedot",
+    "h2_5": "Varaa aika tai kysy lisää",
+    "hero_p": "Teirinkatu 6, Vaasa &nbsp;·&nbsp; Ma-pe 9-17"
+  }
+}
